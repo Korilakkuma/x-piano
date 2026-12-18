@@ -63,7 +63,7 @@
     "@eslint/js": "^10.0.1",
     "css-loader": "^7.1.5",
     "css-minimizer-webpack-plugin": "^8.0.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "husky": "4.3.8",
     "jest": "^30.5.2",
@@ -71,12 +71,12 @@
     "lint-staged": "^17.7.0",
     "mini-css-extract-plugin": "^2.10.2",
     "npm-run-all2": "^9.1.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "stylelint": "^17.16.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-standard": "^40.0.0",
     "terser-webpack-plugin": "^5.6.1",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.0",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.0.0"
   }
